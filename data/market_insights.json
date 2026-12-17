@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17 02:45 KST",
+  "updatedAt": "2026-12-17 11:39 KST",
   "macro": {
     "fx": {
-      "current": 1356.53,
-      "diff": -110.95,
-      "diffPct": -7.56,
+      "current": 1347.98,
+      "diff": -123.76,
+      "diffPct": -8.41,
       "dxy": 99.16,
       "targetBand": {
         "low": 1320,
@@ -2337,27 +2337,27 @@
         {
           "date": "12.16",
           "fullDate": "2026.12.16",
-          "val": 1356.53,
-          "open": 1340.02,
-          "high": 1359.41,
-          "low": 1339.04,
-          "close": 1356.53
+          "val": 1340.89,
+          "open": 1343.95,
+          "high": 1359.4,
+          "low": 1343.3,
+          "close": 1340.89
         },
         {
           "date": "12.17",
           "fullDate": "2026.12.17",
-          "val": 1356.53,
-          "open": 1356.53,
-          "high": 1356.53,
-          "low": 1356.53,
-          "close": 1356.53
+          "val": 1347.98,
+          "open": 1354.65,
+          "high": 1355.3,
+          "low": 1347.88,
+          "close": 1347.98
         }
       ]
     },
     "schd": {
-      "price": 33.175,
-      "diff": 5.705,
-      "diffPct": 20.77,
+      "price": 33.17,
+      "diff": 5.7,
+      "diffPct": 20.75,
       "divYield": 3.55,
       "peRatio": 15.4,
       "divGrowth5Y": 11.8,
@@ -2384,15 +2384,6 @@
         }
       ],
       "history": [
-        {
-          "date": "12.16",
-          "fullDate": "2025.12.16",
-          "val": 27.47,
-          "open": 27.73,
-          "high": 27.75,
-          "low": 27.39,
-          "close": 27.47
-        },
         {
           "date": "12.17",
           "fullDate": "2025.12.17",
@@ -4648,7 +4639,7 @@
           "fullDate": "2026.12.16",
           "val": 33.17,
           "open": 32.89,
-          "high": 33.19,
+          "high": 33.24,
           "low": 32.81,
           "close": 33.17
         },
@@ -4666,24 +4657,15 @@
     "tiger": {
       "name": "TIGER 미국배당다우존스",
       "code": "458730",
-      "price": 14210.0,
-      "diff": 1125.0,
-      "diffPct": 8.6,
+      "price": 14260.0,
+      "diff": 1235.0,
+      "diffPct": 9.48,
       "holdingQty": 6861,
       "divYield": 3.65,
       "divGrowth5Y": 11.8,
       "peRatio": 15.4,
       "desc": "💡 부부 합산 5,062주 보유 중! 매월 약 23.6만 원 배당금이 잔금 준비 통장으로 자동 기여합니다.",
       "history": [
-        {
-          "date": "12.16",
-          "fullDate": "2025.12.16",
-          "val": 13085.0,
-          "open": 13070.0,
-          "high": 13100.0,
-          "low": 13035.0,
-          "close": 13085.0
-        },
         {
           "date": "12.17",
           "fullDate": "2025.12.17",
@@ -6883,20 +6865,20 @@
         {
           "date": "12.17",
           "fullDate": "2026.12.17",
-          "val": 14210.0,
-          "open": 14210.0,
-          "high": 14210.0,
-          "low": 14210.0,
-          "close": 14210.0
+          "val": 14260.0,
+          "open": 14280.0,
+          "high": 14295.0,
+          "low": 14230.0,
+          "close": 14260.0
         }
       ]
     },
     "nasdaq": {
       "name": "미국 나스닥 100",
       "symbol": "^NDX",
-      "price": 26071.398,
-      "diff": 938.458,
-      "diffPct": 3.73,
+      "price": 26252.682,
+      "diff": 1119.742,
+      "diffPct": 4.46,
       "peRatio": 28.5,
       "topSectors": [
         {
@@ -6914,15 +6896,6 @@
       ],
       "desc": "💡 애플·MS·엔비디아 등 글로벌 혁신 기술주 100대 기업 추종 지수. 기술 혁신 및 성장 벤치마크",
       "history": [
-        {
-          "date": "12.16",
-          "fullDate": "2025.12.16",
-          "val": 25132.94,
-          "open": 24991.49,
-          "high": 25188.76,
-          "low": 24922.94,
-          "close": 25132.94
-        },
         {
           "date": "12.17",
           "fullDate": "2025.12.17",
@@ -9176,27 +9149,27 @@
         {
           "date": "12.16",
           "fullDate": "2026.12.16",
-          "val": 26071.4,
+          "val": 26252.68,
           "open": 26119.1,
-          "high": 26130.51,
+          "high": 26359.29,
           "low": 25786.48,
-          "close": 26071.4
+          "close": 26252.68
         },
         {
           "date": "12.17",
           "fullDate": "2026.12.17",
-          "val": 26071.4,
-          "open": 26071.4,
-          "high": 26071.4,
-          "low": 26071.4,
-          "close": 26071.4
+          "val": 26252.68,
+          "open": 26252.68,
+          "high": 26252.68,
+          "low": 26252.68,
+          "close": 26252.68
         }
       ]
     },
     "us10y": {
-      "current": 4.893,
-      "diff": 0.744,
-      "diffPct": 17.93,
+      "current": 4.895,
+      "diff": 0.746,
+      "diffPct": 17.98,
       "status": "단기 반등",
       "desc": "미국 인플레이션 둔화 및 연준 기준금리 인하 기조 반영. 장기 금리 하락은 배당주(SCHD) 가치 재평가 및 주택담보대출 금리 인하에 긍정적",
       "history": [
@@ -11464,7 +11437,7 @@
           "fullDate": "2026.12.16",
           "val": 4.89,
           "open": 4.87,
-          "high": 4.89,
+          "high": 4.91,
           "low": 4.85,
           "close": 4.89
         },
@@ -12757,9 +12730,9 @@
     "wti": {
       "name": "WTI 국제 유가",
       "symbol": "CL=F",
-      "price": 78.27,
-      "diff": 23.0,
-      "diffPct": 41.61,
+      "price": 79.42,
+      "diff": 24.15,
+      "diffPct": 43.69,
       "desc": "💡 글로벌 원유 대표 가격 지표(WTI). 유가 하락은 글로벌 인플레이션 진정과 금리 인하에 우호적인 거시 환경을 조성합니다.",
       "history": [
         {
@@ -15024,29 +14997,29 @@
         {
           "date": "12.16",
           "fullDate": "2026.12.16",
-          "val": 78.27,
+          "val": 78.34,
           "open": 76.1,
-          "high": 78.32,
+          "high": 78.92,
           "low": 75.81,
-          "close": 78.27
+          "close": 78.34
         },
         {
           "date": "12.17",
           "fullDate": "2026.12.17",
-          "val": 78.27,
-          "open": 78.27,
-          "high": 78.27,
-          "low": 78.27,
-          "close": 78.27
+          "val": 79.42,
+          "open": 78.69,
+          "high": 79.45,
+          "low": 78.59,
+          "close": 79.42
         }
       ]
     },
     "vix": {
       "name": "CBOE 변동성 지수 (VIX)",
       "symbol": "^VIX",
-      "price": 24.33,
-      "diff": 7.85,
-      "diffPct": 47.63,
+      "price": 23.77,
+      "diff": 7.29,
+      "diffPct": 44.24,
       "status": "변동성 경계",
       "desc": "💡 월가의 '공포 지수(VIX)'. 20 미만은 안정권, 30 이상은 시장 패닉 구간입니다. 공포 지수가 급등할 때는 우량 배당주를 가장 싼 가격에 모아갈 수 있는 역사적 분할 매수 기회입니다.",
       "history": [
@@ -17339,20 +17312,20 @@
         {
           "date": "12.16",
           "fullDate": "2026.12.16",
-          "val": 24.33,
+          "val": 23.77,
           "open": 24.42,
           "high": 25.36,
-          "low": 24.12,
-          "close": 24.33
+          "low": 23.23,
+          "close": 23.77
         },
         {
           "date": "12.17",
           "fullDate": "2026.12.17",
-          "val": 24.33,
-          "open": 24.33,
-          "high": 24.33,
-          "low": 24.33,
-          "close": 24.33
+          "val": 23.77,
+          "open": 23.77,
+          "high": 23.77,
+          "low": 23.77,
+          "close": 23.77
         }
       ]
     }
@@ -17362,12 +17335,12 @@
     "tigerEstAnnualDividend": 3842160,
     "tigerEstMonthlyDividend": 320180,
     "fxSensitivityComment": "원·달러 환율 10원 변동 시 부부 외화자산(미국 단기국채 983만, SOXL 등) 평가액 약 ±65만원 변동",
-    "vixComment": "VIX 변동성 24.3pt — 🟡 변동성 확대 (분할 매수 템포 조절)"
+    "vixComment": "VIX 변동성 23.8pt — 🟡 변동성 확대 (분할 매수 템포 조절)"
   },
   "toadComment": {
     "icon": "",
     "title": "",
-    "message": "원·달러 환율(1,356.5원)은 안정적인 박스권 흐름을 유지하고 있습니다. 📊<br>미국 국채 10년물 금리(<b>4.89%</b>)와 한국 국고채 10년물 금리(<b>3.08%</b>)가 나란히 하향 안정세를 이어가고 있어, 배당 가치주(SCHD) 주가 모멘텀과 2028년 5월 잔금대출 실행 시 금리 부담 완화에 매우 긍정적입니다.<br>두 분이 모으신 TIGER 미국배당다우존스 <b>6,861주</b>에서 올해 약 <b>3,842,160원 (월 약 320,180원)</b>의 배당금이 통장에 차곡차곡 쌓여 잔금 저축을 가속합니다! 🍷"
+    "message": "원·달러 환율(1,348.0원)은 안정적인 박스권 흐름을 유지하고 있습니다. 📊<br>미국 국채 10년물 금리(<b>4.89%</b>)와 한국 국고채 10년물 금리(<b>3.08%</b>)가 나란히 하향 안정세를 이어가고 있어, 배당 가치주(SCHD) 주가 모멘텀과 2028년 5월 잔금대출 실행 시 금리 부담 완화에 매우 긍정적입니다.<br>두 분이 모으신 TIGER 미국배당다우존스 <b>6,861주</b>에서 올해 약 <b>3,842,160원 (월 약 320,180원)</b>의 배당금이 통장에 차곡차곡 쌓여 잔금 저축을 가속합니다! 🍷"
   },
   "scenarioAnalysis": {
     "title": "원·달러 환율 상승 vs 하락 양방향 시나리오 & 포트폴리오 대응 전략",
@@ -17591,6 +17564,208 @@
         "미10년물",
         "채권금리",
         "잔금대출"
+      ]
+    },
+    {
+      "id": "rep_1",
+      "date": "2026-12-17",
+      "category": "market",
+      "categoryLabel": "🌐 글로벌 시황",
+      "fxDirection": "neutral",
+      "title": "외국인 9일 연속 순매도, 대응 전략",
+      "broker": "메리츠증권",
+      "writer": "이상현",
+      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=655000",
+      "summary": [
+        "주요 기관(메리츠증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
+        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
+        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
+      ],
+      "tags": [
+        "거시경제",
+        "시장전략"
+      ]
+    },
+    {
+      "id": "rep_2",
+      "date": "2026-12-17",
+      "category": "fx",
+      "categoryLabel": "💵 원·달러 환율",
+      "fxDirection": "neutral",
+      "title": "Daily Forex Live",
+      "broker": "우리은행",
+      "writer": "민경원,임환열",
+      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654994",
+      "summary": [
+        "주요 기관(우리은행) 외환 리서치: 대내외 수급 공방 속 1,320~1,370원 박스권 밸런스 장세 진단",
+        "수출업체 네고(하락 압력)와 해외주식 투자 환전(상승 압력)이 팽팽하게 맞서는 균형 구간",
+        "최적 전략: 박스권 하단에서는 배당자산 추가 매수, 상단에서는 환차익 향유 투트랙 대응"
+      ],
+      "tags": [
+        "환율",
+        "외환시장",
+        "달러",
+        "박스권"
+      ]
+    },
+    {
+      "id": "rep_3",
+      "date": "2026-12-17",
+      "category": "market",
+      "categoryLabel": "🌐 글로벌 시황",
+      "fxDirection": "neutral",
+      "title": "YUANTA Research | Daily Digital Asset",
+      "broker": "유안타증권",
+      "writer": "이환욱",
+      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=655013",
+      "summary": [
+        "주요 기관(유안타증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
+        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
+        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
+      ],
+      "tags": [
+        "거시경제",
+        "시장전략"
+      ]
+    },
+    {
+      "id": "rep_4",
+      "date": "2026-12-17",
+      "category": "market",
+      "categoryLabel": "🌐 글로벌 시황",
+      "fxDirection": "neutral",
+      "title": "YUANTA DAILY MARKET VIEW",
+      "broker": "유안타증권",
+      "writer": "리서치센터",
+      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=655012",
+      "summary": [
+        "주요 기관(유안타증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
+        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
+        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
+      ],
+      "tags": [
+        "거시경제",
+        "시장전략"
+      ]
+    },
+    {
+      "id": "rep_5",
+      "date": "2026-12-17",
+      "category": "market",
+      "categoryLabel": "🌐 글로벌 시황",
+      "fxDirection": "neutral",
+      "title": "wake up! 아침에 슼",
+      "broker": "SK증권",
+      "writer": "SK증권 리서치센터",
+      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=655011",
+      "summary": [
+        "주요 기관(SK증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
+        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
+        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
+      ],
+      "tags": [
+        "거시경제",
+        "시장전략"
+      ]
+    },
+    {
+      "id": "rep_6",
+      "date": "2026-12-17",
+      "category": "market",
+      "categoryLabel": "🌐 글로벌 시황",
+      "fxDirection": "neutral",
+      "title": "ibks morning brief",
+      "broker": "IBK투자증권",
+      "writer": "기간산업분석부·혁신기업분석부",
+      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=655007",
+      "summary": [
+        "주요 기관(IBK투자증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
+        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
+        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
+      ],
+      "tags": [
+        "거시경제",
+        "시장전략"
+      ]
+    },
+    {
+      "id": "rep_7",
+      "date": "2026-12-17",
+      "category": "market",
+      "categoryLabel": "🌐 글로벌 시황",
+      "fxDirection": "neutral",
+      "title": "start with ibks",
+      "broker": "IBK투자증권",
+      "writer": "투자분석부",
+      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=655006",
+      "summary": [
+        "주요 기관(IBK투자증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
+        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
+        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
+      ],
+      "tags": [
+        "거시경제",
+        "시장전략"
+      ]
+    },
+    {
+      "id": "rep_8",
+      "date": "2026-12-17",
+      "category": "market",
+      "categoryLabel": "🌐 글로벌 시황",
+      "fxDirection": "neutral",
+      "title": "상상인 Macro Daily",
+      "broker": "상상인증권",
+      "writer": "투자전략팀",
+      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=655003",
+      "summary": [
+        "주요 기관(상상인증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
+        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
+        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
+      ],
+      "tags": [
+        "거시경제",
+        "시장전략"
+      ]
+    },
+    {
+      "id": "rep_9",
+      "date": "2026-12-17",
+      "category": "market",
+      "categoryLabel": "🌐 글로벌 시황",
+      "fxDirection": "neutral",
+      "title": "meritz 2.0 전략공감",
+      "broker": "메리츠증권",
+      "writer": "리서치센터",
+      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=655001",
+      "summary": [
+        "주요 기관(메리츠증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
+        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
+        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
+      ],
+      "tags": [
+        "거시경제",
+        "시장전략"
+      ]
+    },
+    {
+      "id": "rep_10",
+      "date": "2026-12-17",
+      "category": "market",
+      "categoryLabel": "🌐 글로벌 시황",
+      "fxDirection": "neutral",
+      "title": "morning meeting brief",
+      "broker": "대신증권",
+      "writer": "리서치센터",
+      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654996",
+      "summary": [
+        "주요 기관(대신증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
+        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
+        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
+      ],
+      "tags": [
+        "거시경제",
+        "시장전략"
       ]
     },
     {
@@ -20245,208 +20420,6 @@
       "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654672",
       "summary": [
         "주요 기관(대신증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
-        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
-        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
-      ],
-      "tags": [
-        "거시경제",
-        "시장전략"
-      ]
-    },
-    {
-      "id": "rep_7",
-      "date": "2026-11-30",
-      "category": "market",
-      "categoryLabel": "🌐 글로벌 시황",
-      "fxDirection": "neutral",
-      "title": "앤트로픽, 나스닥100 편입 카운트다운",
-      "broker": "메리츠증권",
-      "writer": "이상현",
-      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654632",
-      "summary": [
-        "주요 기관(메리츠증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
-        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
-        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
-      ],
-      "tags": [
-        "거시경제",
-        "시장전략"
-      ]
-    },
-    {
-      "id": "rep_8",
-      "date": "2026-11-30",
-      "category": "market",
-      "categoryLabel": "🌐 글로벌 시황",
-      "fxDirection": "neutral",
-      "title": "중국 증시, 바닥을 통과하나?",
-      "broker": "메리츠증권",
-      "writer": "최설화",
-      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654631",
-      "summary": [
-        "주요 기관(메리츠증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
-        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
-        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
-      ],
-      "tags": [
-        "거시경제",
-        "시장전략"
-      ]
-    },
-    {
-      "id": "rep_9",
-      "date": "2026-11-30",
-      "category": "fx",
-      "categoryLabel": "💵 원·달러 환율",
-      "fxDirection": "neutral",
-      "title": "Daily Forex Live",
-      "broker": "우리은행",
-      "writer": "민경원,임환열",
-      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654620",
-      "summary": [
-        "주요 기관(우리은행) 외환 리서치: 대내외 수급 공방 속 1,320~1,370원 박스권 밸런스 장세 진단",
-        "수출업체 네고(하락 압력)와 해외주식 투자 환전(상승 압력)이 팽팽하게 맞서는 균형 구간",
-        "최적 전략: 박스권 하단에서는 배당자산 추가 매수, 상단에서는 환차익 향유 투트랙 대응"
-      ],
-      "tags": [
-        "환율",
-        "외환시장",
-        "달러",
-        "박스권"
-      ]
-    },
-    {
-      "id": "rep_25",
-      "date": "2026-11-30",
-      "category": "market",
-      "categoryLabel": "🌐 글로벌 시황",
-      "fxDirection": "neutral",
-      "title": "start with ibks",
-      "broker": "IBK투자증권",
-      "writer": "투자분석부",
-      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654667",
-      "summary": [
-        "주요 기관(IBK투자증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
-        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
-        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
-      ],
-      "tags": [
-        "거시경제",
-        "시장전략"
-      ]
-    },
-    {
-      "id": "rep_26",
-      "date": "2026-11-30",
-      "category": "market",
-      "categoryLabel": "🌐 글로벌 시황",
-      "fxDirection": "neutral",
-      "title": "ibks morning brief",
-      "broker": "IBK투자증권",
-      "writer": "기간산업분석부·혁신기업분석부",
-      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654666",
-      "summary": [
-        "주요 기관(IBK투자증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
-        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
-        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
-      ],
-      "tags": [
-        "거시경제",
-        "시장전략"
-      ]
-    },
-    {
-      "id": "rep_27",
-      "date": "2026-11-30",
-      "category": "market",
-      "categoryLabel": "🌐 글로벌 시황",
-      "fxDirection": "neutral",
-      "title": "wake up! 아침에 슼",
-      "broker": "SK증권",
-      "writer": "sk증권 리서치센터",
-      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654663",
-      "summary": [
-        "주요 기관(SK증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
-        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
-        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
-      ],
-      "tags": [
-        "거시경제",
-        "시장전략"
-      ]
-    },
-    {
-      "id": "rep_28",
-      "date": "2026-11-30",
-      "category": "market",
-      "categoryLabel": "🌐 글로벌 시황",
-      "fxDirection": "neutral",
-      "title": "Market NOWCAST : 반등의 지속성",
-      "broker": "SK증권",
-      "writer": "조준기",
-      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654662",
-      "summary": [
-        "주요 기관(SK증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
-        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
-        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
-      ],
-      "tags": [
-        "거시경제",
-        "시장전략"
-      ]
-    },
-    {
-      "id": "rep_29",
-      "date": "2026-11-30",
-      "category": "market",
-      "categoryLabel": "🌐 글로벌 시황",
-      "fxDirection": "neutral",
-      "title": "바닥 낮아진 코스닥 거래대금",
-      "broker": "SK증권",
-      "writer": "나승두",
-      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654660",
-      "summary": [
-        "주요 기관(SK증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
-        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
-        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
-      ],
-      "tags": [
-        "거시경제",
-        "시장전략"
-      ]
-    },
-    {
-      "id": "rep_16",
-      "date": "2026-11-30",
-      "category": "market",
-      "categoryLabel": "🌐 글로벌 시황",
-      "fxDirection": "neutral",
-      "title": "YUANTA Research | Daily Digital Asset",
-      "broker": "유안타증권",
-      "writer": "이환욱",
-      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654657",
-      "summary": [
-        "주요 기관(유안타증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
-        "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
-        "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
-      ],
-      "tags": [
-        "거시경제",
-        "시장전략"
-      ]
-    },
-    {
-      "id": "rep_17",
-      "date": "2026-11-30",
-      "category": "market",
-      "categoryLabel": "🌐 글로벌 시황",
-      "fxDirection": "neutral",
-      "title": "유안타 클라스: Weekly Hot Stocks",
-      "broker": "유안타증권",
-      "writer": "리서치센터",
-      "pdfUrl": "http://consensus.hankyung.com/analysis/downpdf?report_idx=654656",
-      "summary": [
-        "주요 기관(유안타증권) 글로벌 거시 리포트: 주요국 경제지표 및 시장 유동성 환경 진단",
         "거시 변수 불확실성 속에서 우량 자산 중심의 포트폴리오 밸런싱 전략 제시",
         "안전자산과 성장자산의 분산 투자를 통한 장기 목표 달성 솔루션 안내"
       ],
